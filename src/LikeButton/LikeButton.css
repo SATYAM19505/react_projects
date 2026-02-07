@@ -1,0 +1,14 @@
+.box{
+    border-radius: 10px;
+    height: 430px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button{
+    width: 50px;
+}
+p{
+    color: white;
+}
